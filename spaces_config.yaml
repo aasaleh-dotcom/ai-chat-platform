@@ -1,0 +1,4 @@
+title: AI Chat Platform
+description: منصة دردشة ذكية مع نموذج TinyLlama مفتوح المصدر
+sdk: docker
+app_port: 8000
